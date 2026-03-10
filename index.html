@@ -484,12 +484,6 @@
       color: var(--muted);
     }
 
-    .summary {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-    }
-
     .footer {
       padding: 28px 0 42px;
       color: var(--muted);
@@ -512,8 +506,7 @@
       .hero-panel,
       .overview,
       .compare-grid,
-      .video-grid,
-      .summary {
+      .video-grid {
         grid-template-columns: 1fr;
       }
 
@@ -740,10 +733,6 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Simulation videos</h2>
-          <p class="section-copy">
-            Replace the placeholders below with your actual FEA expansion videos. Keep the filenames the same,
-            or edit the source names in the HTML to match your uploaded files.
-          </p>
         </div>
       </div>
 
@@ -773,25 +762,6 @@
             Finite element simulation of the thin semicircular loop during expansion. Use this panel for the large-diameter loop video.
           </p>
         </article>
-      </div>
-    </section>
-
-    <section class="section shell">
-      <div class="summary">
-        <div class="card">
-          <strong>Design takeaway</strong>
-          <p style="margin-top: 12px; color: var(--muted);">
-            The thick and thin loop models differ geometrically, but both use approximately the same total material volume.
-            This makes the comparison visually and mechanically interesting for FEA-focused presentation.
-          </p>
-        </div>
-        <div class="card">
-          <strong>How to finish the page</strong>
-          <p style="margin-top: 12px; color: var(--muted);">
-            Upload your videos to the same GitHub repository, then keep the filenames aligned with the HTML.
-            Once committed, GitHub Pages will update the website automatically.
-          </p>
-        </div>
       </div>
     </section>
   </main>

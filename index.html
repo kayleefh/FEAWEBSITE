@@ -484,99 +484,6 @@
       color: var(--muted);
     }
 
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .figure {
-      padding: 18px;
-    }
-
-    .figure-frame {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #ffffff, #f1e7fb);
-      border: 1px solid rgba(123, 73, 168, 0.12);
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      margin-bottom: 14px;
-    }
-
-    .figure-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .figure-placeholder {
-      text-align: center;
-      padding: 24px;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    .figure-placeholder strong {
-      display: block;
-      color: var(--primary-dark);
-      margin-bottom: 8px;
-      font-size: 1rem;
-    }
-
-    .caption-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
-    }
-
-    .caption-copy {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .timeline {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 6px;
-    }
-
-    .step {
-      padding: 20px;
-      border-radius: 22px;
-      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(244,236,251,0.95));
-      border: 1px solid rgba(123, 73, 168, 0.12);
-      box-shadow: 0 12px 30px rgba(90, 47, 130, 0.08);
-    }
-
-    .step-index {
-      width: 34px;
-      height: 34px;
-      border-radius: 12px;
-      background: var(--primary-dark);
-      color: white;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-
-    .step h3 {
-      color: var(--primary-dark);
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-
-    .step p {
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
     .summary {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -606,9 +513,7 @@
       .overview,
       .compare-grid,
       .video-grid,
-      .gallery-grid,
-      .summary,
-      .timeline {
+      .summary {
         grid-template-columns: 1fr;
       }
 
@@ -660,8 +565,6 @@
         <a href="#overview">Overview</a>
         <a href="#models">Loop Models</a>
         <a href="#videos">Videos</a>
-        <a href="#figures">Figures</a>
-        <a href="#workflow">Workflow</a>
       </div>
     </div>
   </nav>
@@ -745,7 +648,7 @@
               <div class="feature-bullet">3</div>
               <div>
                 <strong>Visual deformation evidence</strong>
-                <p>Videos and figure panels are reserved for showing displacement or stress patterns during expansion.</p>
+                <p>Videos are reserved for showing displacement or stress patterns during expansion.</p>
               </div>
             </div>
           </div>
@@ -873,77 +776,6 @@
       </div>
     </section>
 
-    <section class="section shell" id="figures">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Figure panels</h2>
-          <p class="section-copy">
-            Use this section for still images from your FEA output, such as displacement contours, stress maps, or comparison frames.
-          </p>
-        </div>
-      </div>
-
-      <div class="gallery-grid">
-        <article class="card figure">
-          <div class="figure-frame">
-            <img src="thick-loop-figure.png" alt="Thick loop FEA figure" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-            <div class="figure-placeholder" style="display:none;">
-              <strong>Thick loop figure placeholder</strong>
-              Upload an image named <em>thick-loop-figure.png</em> to show the thick loop contour plot here.
-            </div>
-          </div>
-          <div class="caption-title">Thick loop contour plot</div>
-          <div class="caption-copy">Ideal for displacement, von Mises stress, or strain visualization for the thick loop model.</div>
-        </article>
-
-        <article class="card figure">
-          <div class="figure-frame">
-            <img src="thin-loop-figure.png" alt="Thin loop FEA figure" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-            <div class="figure-placeholder" style="display:none;">
-              <strong>Thin loop figure placeholder</strong>
-              Upload an image named <em>thin-loop-figure.png</em> to show the thin loop contour plot here.
-            </div>
-          </div>
-          <div class="caption-title">Thin loop contour plot</div>
-          <div class="caption-copy">Best used for a matching output view so the two loop models can be compared directly.</div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section shell" id="workflow">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Simulation workflow</h2>
-          <p class="section-copy">
-            This is a clean engineering-style summary of how the FEA portion of the project was structured.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline">
-        <div class="step">
-          <div class="step-index">1</div>
-          <h3>Geometry definition</h3>
-          <p>Each loop was represented as a semicircular band using measured loop dimensions.</p>
-        </div>
-        <div class="step">
-          <div class="step-index">2</div>
-          <h3>Boundary conditions</h3>
-          <p>The lower ends of the semicircle were fixed while expansion displacement was applied.</p>
-        </div>
-        <div class="step">
-          <div class="step-index">3</div>
-          <h3>Numerical solution</h3>
-          <p>The simulation generated deformation and contour results for comparison between loop types.</p>
-        </div>
-        <div class="step">
-          <div class="step-index">4</div>
-          <h3>Interpretation</h3>
-          <p>Differences in loop size and width were examined through displacement behavior and visual contours.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="section shell">
       <div class="summary">
         <div class="card">
@@ -956,7 +788,7 @@
         <div class="card">
           <strong>How to finish the page</strong>
           <p style="margin-top: 12px; color: var(--muted);">
-            Upload your videos and contour screenshots to the same GitHub repository, then keep the filenames aligned with the HTML.
+            Upload your videos to the same GitHub repository, then keep the filenames aligned with the HTML.
             Once committed, GitHub Pages will update the website automatically.
           </p>
         </div>
